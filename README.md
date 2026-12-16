@@ -42,7 +42,7 @@ Losing customers costs a telecom company recurring revenue, and replacing them c
    - **Contract and billing:** `Contract`, `Paperless Billing`, `Payment Method`, `Offer`, `Monthly Charge`
    - **Revenue:** `Total Charges`, `Total Refunds`, `Total Extra Data Charges`, `Total Long Distance Charges`, `Total Revenue`
    - **Churn:** `Customer Status`, `Churn Category`, `Churn Reason`
-Field definitions are in [**telecom_churn_data_dictionary.csv.**]
+= Field definitions are in [**telecom_churn_data_dictionary.csv.**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/project%20files/telecom_churn_data_dictionary.csv)
 
 ## ☑️Business questions answered
 - How many customers churned, and what is the churn rate?
@@ -106,10 +106,27 @@ Competitor had better devices (313 customers), competitor made a better offer (3
   - **Revenue Lost to Churn:** total revenue from churned customers ($3.68M)
   - **Monthly Revenue at Risk:** the monthly charges of customers who stayed and carry a High Risk flag ($10.89K per month, about $130.6K a year). The High Risk Flag column marks customers on a month-to-month contract with 12 months of tenure or less, no Online Security and a monthly charge above the average ($63.60).
 
+## 📂 Repository Structure
 
+```text
+├── images/
+│   └── telecom_customer_churn_dashboard.png
+├── project files/
+│   ├── telecom_churn_data_dictionary.csv
+│   ├── telecom_churn_raw_dataset.csv
+│   └── telecom_customer_churn_dashboard.pbix
+└── README.md
+```
 
+## 📒 Project Files
 
-
+| File | Description |
+| :--- | :--- |
+| [**telecom_customer_churn_dashboard.pbix**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/project%20files/telecom_customer_churn_dashboard.pbix) | Power BI report containing the data model, DAX measures, and interactive visuals (open in Power BI Desktop). |
+| [**telecom_churn_raw_dataset.csv**]() | Raw telecom customer churn dataset (`7,043` customer records). |
+| [**telecom_churn_data_dictionary.csv**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/project%20files/telecom_churn_data_dictionary.csv) | Field definitions and metadata explaining every dataset column. |
+| [**telecom_customer_churn_dashboard.png**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/images/telecom_customer_churn_dashboard.png) | High-resolution screenshot of the final Power BI dashboard. |
+| **README.md** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
