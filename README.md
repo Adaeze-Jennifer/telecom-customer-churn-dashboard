@@ -1,5 +1,5 @@
 # Telecom Customer Churn Analysis | Power BI 📊
-A Power BI dashboard analysing 7,043 telecom customers in California to show who churns, why they leave and how much revenue is at stake.
+An interactive Power BI dashboard analyzing 7,043 telecom customers in California to show who churns, why they leave and how much revenue is at stake.
 
 ![Dashboard](images/telecom_customer_churn_dashboard.png)
 
