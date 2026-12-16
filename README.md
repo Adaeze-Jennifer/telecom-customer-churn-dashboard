@@ -1,4 +1,7 @@
 # Telecom Customer Churn Analysis | Power BI 📊
+A Power BI dashboard analysing 7,043 telecom customers in California to show who churns, why they leave and how much revenue is at stake.
+
+[!dashboard](images/telecom_customer_churn_dashboard.png)
 
 ## 📌Highlights
 - Churn is **26.54%:** **1,869** of 7,043 customers left in the quarter.
@@ -49,9 +52,7 @@ Field definitions are in [**telecom_churn_data_dictionary.csv.**]
 - How much revenue has been lost to churn, and how much is still at risk among high-risk customers who are still active?
 - Do gender and add-on services affect churn?
 
-## 📈Key Analytical Findings
 ## 📈 Key Analytical Findings
-
 | S/N | Area | Result |
 | :---: | :--- | :--- |
 | 1 | **Overall** | **1,869** churned of **7,043** customers (**26.54%**); **454** customers joined in the quarter |
@@ -66,7 +67,7 @@ Field definitions are in [**telecom_churn_data_dictionary.csv.**]
 | 10 | **Marketing&nbsp;offer** | **Offer E** 52.92%, Offer D 26.74%, Offer C 22.89%, Offer B 12.26%, Offer A 6.73%; no offer 27.11% |
 | 11 | **High-risk&nbsp;profile** | **820** customers meet the `High Risk Flag`, and **73.54%** of them churned. **137** are still active, paying **$10.89K** a month |
 
-#### Top churn reasons: 
+### Top churn reasons: 
 Competitor had better devices (313 customers), competitor made a better offer (311), attitude of support person (220), competitor offered more data (117) and higher download speeds (100).
 
 ## 📊Insights and Business Implication
