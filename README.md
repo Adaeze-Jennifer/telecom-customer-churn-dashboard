@@ -123,10 +123,10 @@ Competitor had better devices (313 customers), competitor made a better offer (3
 | File | Description |
 | :--- | :--- |
 | [**telecom_customer_churn_dashboard.pbix**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/project%20files/telecom_customer_churn_dashboard.pbix) | Power BI report containing the data model, DAX measures, and interactive visuals (open in Power BI Desktop). |
-| [**telecom_churn_raw_dataset.csv**]() | Raw telecom customer churn dataset (`7,043` customer records). |
+| [**telecom_churn_raw_dataset.csv**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/project%20files/telecom_churn_raw_dataset.csv) | Raw telecom customer churn dataset (`7,043` customer records). |
 | [**telecom_churn_data_dictionary.csv**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/project%20files/telecom_churn_data_dictionary.csv) | Field definitions and metadata explaining every dataset column. |
 | [**telecom_customer_churn_dashboard.png**](https://github.com/Adaeze-Jennifer/telecom-customer-churn-dashboard/blob/main/images/telecom_customer_churn_dashboard.png) | High-resolution screenshot of the final Power BI dashboard. |
-| **README.md** | Executive summary, methodology, key findings, business implications, and recommendations. |
+| [**README.md**](#top) | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
